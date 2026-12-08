@@ -462,7 +462,7 @@
             <div class="job-cat">Руководитель продаж</div>
             <h1 class="name">Рузанов<br>Иван <br class="break-name">Андреевич</h1>
         </div>
-        <img src="photo.jpeg" class="photo" alt="Фото Рузанова Ивана" loading="eager">
+        <img src="/photo.jpeg" class="photo" alt="Фото Рузанова Ивана" loading="eager">
     </header>
 
     <div class="divider"></div>
@@ -735,8 +735,8 @@
     // Простое скачивание готового PDF-файла
     function downloadPDF() {
         const filename = currentVersion === 'full' 
-            ? 'Ivan Ruzanov - Head of Sales - full.pdf'
-            : 'Ivan Ruzanov - Head of Sales - short.pdf';
+            ? '/Ivan Ruzanov - Head of Sales - full.pdf'
+            : '/Ivan Ruzanov - Head of Sales - short.pdf';
         
         const link = document.createElement('a');
         link.href = filename;
